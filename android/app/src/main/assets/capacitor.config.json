@@ -1,0 +1,9 @@
+{
+	"appId": "com.vaultx.mobile",
+	"appName": "VaultX",
+	"webDir": "dist/renderer",
+	"bundledWebRuntime": false,
+	"server": {
+		"androidScheme": "https"
+	}
+}
